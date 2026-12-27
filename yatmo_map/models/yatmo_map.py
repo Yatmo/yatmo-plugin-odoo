@@ -27,7 +27,8 @@ COUNTRIES = [
     ("CY", "Cyprus"), ("DE", "Germany"), ("ES", "Spain"), ("FR", "France"), ("GR", "Greece"),
     ("HR", "Croatia"), ("IE", "Ireland"), ("IT", "Italy"), ("LU", "Luxembourg"),
     ("MA", "Morocco"), ("ME", "Montenegro"), ("MT", "Malta"), ("NL", "Netherlands"),
-    ("PT", "Portugal"), ("RS", "Serbia"), ("SI", "Slovenia"), ("UK", "United Kingdom"),
+    ("NO", "Norway"), ("PT", "Portugal"), ("RS", "Serbia"), ("SI", "Slovenia"),
+    ("TN", "Tunisia"), ("UK", "United Kingdom"),
 ]
 COUNTRY_CODES = [code for code, _label in COUNTRIES]
 
@@ -38,7 +39,7 @@ LANGUAGES = [
     ("EL", "Ελληνικά"), ("HR", "Hrvatski"), ("MT", "Malti"), ("SL", "Slovenščina"),
     ("SR", "Srpski"), ("BS", "Bosanski"), ("CNR", "Crnogorski"), ("SQ", "Shqip"),
     ("BG", "Български"), ("TR", "Türkçe"), ("AR", "العربية"), ("RU", "Русский"),
-    ("ZH", "汉语"), ("JA", "日本語"), ("HI", "हिन्दी"),
+    ("ZH", "汉语"), ("JA", "日本語"), ("HI", "हिन्दी"), ("NO", "Norsk bokmål"),
 ]
 LANGUAGE_CODES = [code for code, _label in LANGUAGES]
 
@@ -502,6 +503,9 @@ class YatmoMap(models.AbstractModel):
         # Yatmo calls Montenegrin CNR (it has no ISO 639-1 code).
         if locale.startswith("cnr") or locale.startswith("me_"):
             return "CNR"
+        # Odoo calls Norwegian Bokmal "nb_NO" and Nynorsk "nn_NO"; Yatmo serves both as NO.
+        if locale[:2] in ("nb", "nn"):
+            return "NO"
         code = locale[:2].upper()
         return code if code in LANGUAGE_CODES else "EN"
 

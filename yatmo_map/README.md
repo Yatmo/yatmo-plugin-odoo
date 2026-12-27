@@ -8,3 +8,5 @@ an Odoo website (Odoo 17.0 to 20.0, one package per series). A Yatmo licence key
 - Site defaults in Website > Configuration > Settings > Yatmo neighbourhood map.
 
 Documentation: https://documentation.yatmo.com/plugins/odoo
+
+What the module shows: https://yatmo.com/real-estate-map-widget. All integrations: https://yatmo.com/integrations
