@@ -85,6 +85,13 @@ class TestYatmoMap(TransactionCase):
         src = html.split('src="', 1)[1].split('"', 1)[0].replace("&amp;", "&")
         return {k: v[0] for k, v in parse_qs(urlparse(src).query).items()}
 
+    def test_site_language_of_norwegian_and_montenegrin_pages(self):
+        self.assertEqual(self.yatmo.site_language("nb_NO"), "NO")
+        self.assertEqual(self.yatmo.site_language("nn_NO"), "NO")
+        self.assertEqual(self.yatmo.site_language("me_ME"), "CNR")
+        self.assertEqual(self.yatmo.site_language("fr_BE"), "FR")
+        self.assertEqual(self.yatmo.site_language("xx_XX"), "EN")
+
     def test_map_from_coordinates_and_defaults(self):
         html = str(self.yatmo.render_map({"latitude": "50,8461", "longitude": "4.3664", "language": "fr"}))
         self.assertIn('class="yatmo-map-embed"', html)
