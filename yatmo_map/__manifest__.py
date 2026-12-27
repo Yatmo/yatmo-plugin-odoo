@@ -1,13 +1,13 @@
 # Yatmo Neighbourhood Map for Odoo 19.0 and 20.0 (new website builder). The version below has no
 # series prefix (each Odoo adds its own); the build script (Plugins/Odoo/build-yatmo-map.ps1) writes
-# "<series>.1.0.0" in each package and, for 19.0, swaps yatmo_options_register.js (20: options
+# "<series>.1.0.1" in each package and, for 19.0, swaps yatmo_options_register.js (20: options
 # attached through website.BuilderOptions) for yatmo_options_register.js (19: builder_options resource).
 {
     "name": "Yatmo Neighbourhood Map",
     "summary": "Neighbourhood map, points of interest, travel times and an indexable "
                "neighbourhood text on your property pages",
     "description": "See static/description/index.html",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.0.1",
     "category": "Website/Website",
     "author": "Yatmo SRL",
     "website": "https://yatmo.com",

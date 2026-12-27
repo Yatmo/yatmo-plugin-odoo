@@ -544,6 +544,11 @@ msgid "NL (Nederlands)"
 msgstr ""
 
 #. module: yatmo_map
+#: model:ir.model.fields.selection,name:yatmo_map.selection__res_config_settings__yatmo_language__no
+msgid "NO (Norsk bokmål)"
+msgstr ""
+
+#. module: yatmo_map
 #. odoo-python
 #: code:addons/yatmo_map/models/yatmo_map.py:0
 #: model:ir.model.fields,field_description:yatmo_map.field_res_config_settings__yatmo_text_cities
@@ -564,6 +569,11 @@ msgstr ""
 #. odoo-python
 #: code:addons/yatmo_map/models/yatmo_map.py:0
 msgid "No property location: give an address or coordinates."
+msgstr ""
+
+#. module: yatmo_map
+#: model:ir.model.fields.selection,name:yatmo_map.selection__res_config_settings__yatmo_country__no
+msgid "Norway"
 msgstr ""
 
 #. module: yatmo_map
@@ -841,6 +851,11 @@ msgstr ""
 #. module: yatmo_map
 #: model:ir.model.fields.selection,name:yatmo_map.selection__res_config_settings__yatmo_route_from__popup
 msgid "Travel times in the place popup only"
+msgstr ""
+
+#. module: yatmo_map
+#: model:ir.model.fields.selection,name:yatmo_map.selection__res_config_settings__yatmo_country__tn
+msgid "Tunisia"
 msgstr ""
 
 #. module: yatmo_map
